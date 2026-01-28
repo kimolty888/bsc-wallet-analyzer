@@ -1,0 +1,15 @@
+{
+  "name": "bsc-wallet-analyzer",
+  "version": "1.0.0",
+  "description": "BSC钱包分析工具 - 追踪聪明钱和鲸鱼地址",
+  "main": "index.js",
+  "scripts": {
+    "analyze": "node index.js"
+  },
+  "keywords": ["bsc", "wallet", "analyzer", "whale-tracker", "smart-money"],
+  "author": "Kimolty",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
